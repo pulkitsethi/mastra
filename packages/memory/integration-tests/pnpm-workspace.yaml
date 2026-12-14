@@ -2,6 +2,8 @@ packages:
   - '.'
 
 overrides:
+  # GHSA-p4f5-76q4-ffq7: pin transitive Vite off 8.1.5.
+  vite: 8.1.7
   '@mastra/ai-sdk': link:../../../client-sdks/ai-sdk
   '@mastra/client-js': link:../../../client-sdks/client-js
   '@mastra/core': link:../../core

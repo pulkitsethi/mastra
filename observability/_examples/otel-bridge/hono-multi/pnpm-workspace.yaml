@@ -3,3 +3,21 @@ packages:
   - service-one
   - service-two
   - service-mastra
+
+allowBuilds:
+  esbuild: false
+  protobufjs: false
+
+catalog:
+  typescript: ^5.9.3
+  tsx: ^4.21.0
+
+overrides:
+  '@mastra/core': link:../../../../packages/core
+  '@mastra/hono': link:../../../../server-adapters/hono
+  '@mastra/observability': link:../../../mastra
+  '@mastra/otel-bridge': link:../../../otel-bridge
+  '@mastra/otel-exporter': link:../../../otel-exporter
+  mastra: link:../../../../packages/cli
+  # GHSA-p4f5-76q4-ffq7: Vite 5.4.21 is in the vulnerable range; 6.4.6 is the patched release.
+  vite: 6.4.6

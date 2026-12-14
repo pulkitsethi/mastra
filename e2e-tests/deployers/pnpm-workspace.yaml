@@ -4,3 +4,7 @@ packages:
 allowBuilds:
   esbuild: true
   snyk: false
+
+# GHSA-p4f5-76q4-ffq7: pin transitive Vite off 8.1.5.
+overrides:
+  vite: 8.1.7
